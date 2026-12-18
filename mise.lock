@@ -55,6 +55,9 @@ aube = { path = ".mise/locks/cspell/10.4.0", digest = "sha256:670a0b66c1266308ee
 backend = "npm:cspell"
 specifiers = ["10"]
 
+[tools.cspell.provenance]
+repository = "github.com/streetsidesoftware/cspell"
+
 [[tools.jactionlint]]
 version = "2.6.0"
 backend = "packslip:github.com/jdx/jactionlint"
