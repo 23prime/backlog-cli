@@ -8,4 +8,4 @@ zizmorcore
 frontmatter
 betterleaks
 cicd
-jactionlint
+arbitre
