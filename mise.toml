@@ -18,7 +18,7 @@ node = "26"
 markdownlint-cli2 = "0.24.2"
 
 # GitHub Actions
-arbitre = "3.0.0"
+arbitre = "v3.1.0"
 shellcheck = "0.11"
 zizmor = "1.33.1"
 
