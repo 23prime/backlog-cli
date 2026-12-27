@@ -18,7 +18,7 @@ node = "26"
 pnpm = "11"
 
 # Markdown
-markdownlint-cli2 = "0.24.2"
+markdownlint-cli2 = "0.25.0"
 
 # GitHub Actions
 arbitre = "v3.1.0"
@@ -27,7 +27,7 @@ zizmor = "1.33.1"
 
 # Git
 lefthook = "2.3.3"
-betterleaks = "v1.10.1"
+betterleaks = "v2.0.3"
 
 # Spell Check
 cspell = "10"
