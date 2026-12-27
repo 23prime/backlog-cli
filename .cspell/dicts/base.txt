@@ -9,3 +9,5 @@ frontmatter
 betterleaks
 cicd
 arbitre
+textconv
+pipefail
