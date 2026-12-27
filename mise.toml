@@ -18,7 +18,7 @@ node = "26"
 pnpm = "11"
 
 # Markdown
-markdownlint-cli2 = "0.24.2"
+markdownlint-cli2 = "0.25.0"
 
 # GitHub Actions
 arbitre = "v3.1.0"
